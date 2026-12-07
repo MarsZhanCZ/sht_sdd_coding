@@ -163,3 +163,6 @@ spec.md  plan.md  tasks.md  eval.md  learnings.md
 ## 验收标准
 
 见 [`prd.md` §4](./prd.md#4-验收标准与交付物)。核心是：基准场景（Golden Path）跑通、两大类各 ≥3 个场景正确路由、路由准确率 ≥85%、能演示一次高可用降级、执行过程可解释。
+
+
+sht_ds_apikey  sk-9db38c6924b446c58363376a4210b0f(6-1) 最后一位做个计算哦
